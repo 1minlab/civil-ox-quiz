@@ -1,0 +1,2023 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>9급 O/X 암기 퀴즈</title>
+<meta name="description" content="2027 9급 6과목(국어·영어문법·행정학·행정법·컴퓨터일반·정보보호론) 120문항 O/X·빈칸 암기 퀴즈. 오늘의 모닝 챌린지 10문제.">
+<meta name="theme-color" content="#F6F7F9">
+<link rel="canonical" href="https://jospehseo.github.io/civil-ox-quiz/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="9급 O/X 암기 퀴즈">
+<meta property="og:url" content="https://jospehseo.github.io/civil-ox-quiz/">
+<meta property="og:title" content="9급 O/X 암기 퀴즈 — 6과목 120문항">
+<meta property="og:description" content="국어·영어문법·행정학·행정법·컴퓨터일반·정보보호론 O/X·빈칸 퀴즈. 오늘의 모닝 챌린지 10문제.">
+<meta property="og:image" content="https://jospehseo.github.io/civil-ox-quiz/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="9급 O/X 암기 퀴즈 미리보기">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<style>:root{
+  --ground:#F6F7F9; --card:#FFFFFF; --fill:#F3F4F6;
+  --text:#111214; --quiet:#6B7078; --faint:#9AA0A8;
+  --key:#000000; --on-key:#FFFFFF;
+  --track:#E7E9ED;
+  --ok:#0E7A4F; --ok-bg:#E5F4EC;
+  --bad:#BE352B; --bad-bg:#FBEAE8;
+  --amber:#9A5B08;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --ground:#101114; --card:#1B1D22; --fill:rgb(255 255 255 / .07);
+    --text:#F4F5F7; --quiet:#B6BAC4; --faint:#7E8490;
+    --key:#F4F5F7; --on-key:#111214;
+    --track:rgb(255 255 255 / .13);
+    --ok:#57DE9E; --ok-bg:rgb(87 222 158 / .13);
+    --bad:#FF8E7F; --bad-bg:rgb(255 142 127 / .13);
+    --amber:#F3B45C;
+  }
+}
+*{box-sizing:border-box}
+[hidden]{display:none !important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ground);color:var(--text);
+  font-family:Pretendard,system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  font-variant-numeric:tabular-nums;word-break:keep-all;overflow-wrap:break-word;
+  -webkit-tap-highlight-color:transparent;line-height:1.5;font-size:15px}
+button,input,textarea{font:inherit;color:inherit}
+button{border:0;background:none;padding:0;cursor:pointer}
+h1,h2,h3,p{margin:0}
+a{color:inherit}
+#app{max-width:1040px;margin:0 auto;padding:20px 16px calc(44px + env(safe-area-inset-bottom))}
+.screen[hidden]{display:none}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin:2px 2px 16px}
+.top h1{font-size:24px;line-height:1.25;letter-spacing:-.02em;text-wrap:balance}
+.sub{margin-top:4px;font-size:13px;color:var(--quiet)}
+.eyebrow{font-size:13px;color:var(--quiet);margin-bottom:6px}
+.h2{font-size:16px;line-height:1.35;letter-spacing:-.01em}
+.quiet{color:var(--quiet);font-size:13px}
+.fine{font-size:12px;color:var(--quiet);margin-top:8px;line-height:1.5}
+.card{background:var(--card);border-radius:20px;padding:18px;margin-bottom:12px}
+.col{min-width:0}
+.wide-grid{display:block}
+.streak{background:var(--fill);border-radius:999px;padding:7px 12px;font-size:13px;font-weight:600;color:var(--quiet);white-space:nowrap}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 16px;
+  border-radius:12px;background:var(--fill);color:var(--text);font-weight:700;font-size:15px;text-align:center;
+  transition:transform 120ms ease-out,opacity 120ms ease-out}
+.btn:active{transform:scale(.97)}
+.btn:disabled{opacity:.5}
+.btn.key{background:var(--key);color:var(--on-key)}
+.btn.block{display:flex;width:100%}
+.btn.small{min-height:44px;font-size:14px;padding:0 10px;flex:1;white-space:nowrap}
+.btn.ghost{background:var(--fill);color:var(--quiet)}
+.textbtn{display:inline-flex;align-items:center;min-height:44px;padding:0 6px;font-size:14px;font-weight:600;color:var(--quiet)}
+/* home */
+.morning{background:var(--key);color:var(--on-key)}
+.morning .eyebrow,.morning .desc,.morning .fine{color:var(--on-key);opacity:.72}
+.morning h2{font-size:24px;letter-spacing:-.02em;line-height:1.2;margin-bottom:6px}
+.morning .desc{font-size:14px;margin-bottom:14px}
+.morning .btn.key{background:var(--card);color:var(--text);margin-top:12px}
+.pill{display:inline-block;border-radius:999px;padding:5px 11px;font-size:13px;font-weight:700;background:var(--card);color:var(--text)}
+.morning .pill{margin-bottom:12px}
+.morning-done[hidden]{display:none}
+.stats-card .h2{margin-bottom:8px}
+.kv{display:flex;justify-content:space-between;align-items:baseline;padding:7px 0;font-size:14px;color:var(--quiet)}
+.kv b{color:var(--text);font-size:16px;font-weight:700}
+.sec-head{display:flex;justify-content:space-between;align-items:baseline;margin:4px 2px 10px}
+.subject-list{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+.subj{background:var(--card);border-radius:20px;padding:15px 16px;min-width:0}
+.subj-head{display:flex;align-items:center;gap:8px}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;flex:none}
+.subj-name{font-size:16px;line-height:1.3}
+.subj-n{margin-left:auto}
+.subj-stat{font-size:13px;color:var(--quiet);margin-top:7px}
+.track{height:6px;border-radius:999px;background:var(--track);overflow:hidden;margin:10px 0 12px}
+.fill{height:100%;width:0;border-radius:999px;background:var(--key);transition:width 180ms ease-out}
+.subj-actions{display:flex;gap:8px}
+/* quiz */
+.quiz-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 12px}
+.quiz-meta{display:flex;align-items:baseline;gap:8px;font-size:14px;font-weight:600;color:var(--quiet);min-width:0}
+#quiz-mode{color:var(--text);font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:46vw}
+.track.q{margin:0 0 14px}
+.qcard{padding:22px 18px}
+.qtype{font-size:12.5px;font-weight:700;color:var(--quiet);margin-bottom:10px;letter-spacing:.01em}
+.qtext{font-size:20px;line-height:1.55;font-weight:700;letter-spacing:-.01em}
+.ox-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+.ox-row[hidden]{display:none}
+.ox-btn{min-height:98px;border-radius:16px;background:var(--fill);color:var(--text);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+  transition:transform 120ms ease-out,background-color 140ms ease-out,color 140ms ease-out}
+.ox-btn b{font-size:34px;line-height:1;font-weight:800}
+.ox-btn span{font-size:12px;color:var(--quiet);font-weight:600}
+.ox-btn:active{transform:scale(.97)}
+.ox-btn:disabled{opacity:1}
+.ox-btn:disabled span{opacity:.75}
+.ox-btn.picked-ok{background:var(--ok-bg);color:var(--ok)}
+.ox-btn.picked-bad{background:var(--bad-bg);color:var(--bad)}
+.ox-btn.rev{color:var(--ok)}
+.fill-row{display:flex;gap:8px;margin-top:20px}
+.fill-row[hidden]{display:none}
+.field{flex:1;min-width:0;height:54px;border:0;border-radius:12px;background:var(--fill);
+  padding:0 14px;font-size:17px;font-weight:600;outline:none}
+.field:focus{box-shadow:0 0 0 2px var(--key)}
+.field:disabled{opacity:.75}
+.fill-row .btn{min-height:54px;padding:0 18px}
+.giveup{margin-top:6px}
+.giveup[hidden]{display:none}
+.feedback{margin-top:18px;border-radius:12px;padding:14px;background:var(--fill)}
+.feedback[hidden]{display:none}
+.fb-state{font-size:15px;font-weight:800;margin-bottom:4px}
+.fb-state.ok{color:var(--ok)}
+.fb-state.bad{color:var(--bad)}
+.fb-answer{font-size:15px;font-weight:700;margin-bottom:6px}
+.fb-exp{font-size:14.5px;line-height:1.6}
+.fb-src{margin-top:8px;font-size:12px;color:var(--quiet)}
+.quiz-actions{margin-top:14px}
+.quiz-actions .btn[hidden]{display:none}
+/* result */
+.score{font-size:46px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.score-of{font-size:22px;font-weight:600;color:var(--quiet)}
+.score-sub{margin-top:6px;margin-bottom:14px;color:var(--quiet);font-size:14px}
+.breakdown{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.bd-row{display:flex;justify-content:space-between;align-items:baseline;gap:8px;background:var(--fill);border-radius:10px;padding:9px 12px;font-size:14px}
+.bd-row span{color:var(--quiet);min-width:0}
+.bd-row b{font-weight:700;white-space:nowrap}
+.wrong-item{margin-top:14px}
+.wrong-item:first-child{margin-top:6px}
+.wq{font-size:14.5px;font-weight:600;line-height:1.5}
+.wa{font-size:13px;color:var(--quiet);margin-top:4px;line-height:1.5}
+.wa b{color:var(--ok)}
+.res-actions{display:grid;gap:8px;margin-bottom:12px}
+.share-text{display:block;width:100%;border:0;border-radius:12px;background:var(--fill);
+  padding:12px;font-size:13.5px;line-height:1.55;color:var(--text);resize:none;outline:none;margin:10px 0 10px;
+  min-height:160px}
+.share-text:focus{box-shadow:0 0 0 2px var(--key)}
+/* cta */
+.cta{margin-top:4px}
+.cta-card{background:var(--card);border-radius:20px;padding:18px}
+.cta-title{font-size:17px;letter-spacing:-.01em;margin-bottom:2px}
+.cta-link{display:block;text-decoration:none;color:inherit;background:var(--fill);border-radius:12px;
+  padding:12px 14px;margin-top:8px;transition:transform 120ms ease-out}
+.cta-link:active{transform:scale(.98)}
+.cta-link.soon{opacity:.92}
+.cta-tag{display:block;font-size:11.5px;font-weight:700;color:var(--quiet);margin-bottom:3px}
+.cta-tag.pending{color:var(--amber)}
+.cta-link b{display:block;font-size:15px;line-height:1.4}
+.cta-meta{display:block;font-size:12.5px;color:var(--quiet);margin-top:2px}
+@media (min-width:760px){
+  #app{padding-top:28px}
+  .wide-grid{display:grid;grid-template-columns:minmax(0,370px) minmax(0,1fr);gap:16px;align-items:start}
+  .wide-grid .col>.card:last-child{margin-bottom:0}
+  .subject-list{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .breakdown{grid-template-columns:1fr 1fr 1fr}
+  .quiz-top,.track.q,.qcard,.quiz-actions{max-width:720px;margin-left:auto;margin-right:auto}
+  .track.q{margin-bottom:14px}
+  .qcard{margin-bottom:0}
+}
+@media (prefers-reduced-motion: reduce){*{transition:none}}</style>
+</head>
+<body>
+<main id="app">
+  <section id="scr-home" class="screen">
+    <header class="top">
+      <div>
+        <h1>9급 O/X 암기 퀴즈</h1>
+        <p class="sub">6과목 120문항 · 공시 1분</p>
+      </div>
+      <div id="home-streak" class="streak">연속 0</div>
+    </header>
+    <div class="wide-grid">
+      <div class="col">
+        <section class="card morning">
+          <p class="eyebrow" id="morning-date">오늘</p>
+          <h2>오늘의 모닝 챌린지</h2>
+          <p class="desc" id="morning-desc">6과목에서 고른 10문제 · 약 3분</p>
+          <div id="morning-done" class="morning-done" hidden></div>
+          <button id="btn-morning" class="btn key block" type="button">모닝 챌린지 시작</button>
+          <p class="fine" id="morning-note">매일 문제가 바뀝니다 · 6과목에서 고른 10문제</p>
+        </section>
+        <section class="card stats-card">
+          <h2 class="h2">내 기록</h2>
+          <div class="kv"><span>전체 정답률</span><b id="home-acc">—</b></div>
+          <div class="kv"><span>푼 문제</span><b id="home-count">0 / 120</b></div>
+          <div class="kv"><span>연속 정답</span><b id="home-streak2">0</b></div>
+          <div class="kv"><span>최고 연속</span><b id="home-best">0</b></div>
+        </section>
+      </div>
+      <div class="col">
+        <div class="sec-head"><h2 class="h2">과목별</h2><span class="quiet" id="home-wrong-total"></span></div>
+        <div id="subject-list" class="subject-list"></div>
+      </div>
+    </div>
+    <section class="cta" id="home-cta"></section>
+  </section>
+
+  <section id="scr-quiz" class="screen" hidden>
+    <header class="quiz-top">
+      <button id="btn-quit" class="textbtn" type="button">목록</button>
+      <div class="quiz-meta"><span id="quiz-mode">국어</span><span id="quiz-count">1 / 20</span></div>
+      <div id="quiz-streak" class="streak">연속 0</div>
+    </header>
+    <div class="track q"><div id="quiz-bar" class="fill"></div></div>
+    <article class="card qcard">
+      <p class="qtype" id="quiz-type">O/X 판단</p>
+      <p class="qtext" id="quiz-q"></p>
+      <div id="quiz-ox" class="ox-row">
+        <button id="btn-o" class="ox-btn" type="button"><b>O</b><span>옳다</span></button>
+        <button id="btn-x" class="ox-btn" type="button"><b>X</b><span>옳지 않다</span></button>
+      </div>
+      <form id="fill-form" class="fill-row" hidden>
+        <input id="fill-input" class="field" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="빈칸에 들어갈 말" aria-label="빈칸 답">
+        <button id="btn-check" class="btn key" type="submit">확인</button>
+      </form>
+      <button id="btn-giveup" class="textbtn giveup" type="button">모르겠어요 · 답 보기</button>
+      <div id="feedback" class="feedback" hidden>
+        <p id="fb-state" class="fb-state"></p>
+        <p id="fb-answer" class="fb-answer"></p>
+        <p id="fb-exp" class="fb-exp"></p>
+        <p id="fb-src" class="fb-src"></p>
+      </div>
+    </article>
+    <div class="quiz-actions">
+      <button id="btn-next" class="btn key block" type="button" hidden>다음 문제</button>
+    </div>
+  </section>
+
+  <section id="scr-result" class="screen" hidden>
+    <header class="top">
+      <div>
+        <p class="eyebrow" id="res-mode">모닝 챌린지</p>
+        <h1 id="res-title">오늘의 모닝 챌린지 완료</h1>
+      </div>
+    </header>
+    <div class="wide-grid">
+      <div class="col">
+        <section class="card score-card">
+          <p class="score"><span id="res-score">0</span><span class="score-of" id="res-total"> / 10</span></p>
+          <p class="score-sub"><span id="res-pct">0%</span> · <span id="res-line">최고 연속 0</span></p>
+          <div id="res-breakdown" class="breakdown"></div>
+        </section>
+        <section class="card" id="res-wrong-card">
+          <h2 class="h2">틀린 문제</h2>
+          <div id="res-wrong" class="wrong-list"></div>
+        </section>
+        <div class="res-actions">
+          <button id="btn-retry-wrong" class="btn block" type="button" hidden>오답만 다시 풀기</button>
+          <button id="btn-retry-all" class="btn block" type="button">같은 범위 다시 풀기</button>
+          <button id="btn-home" class="btn key block" type="button">과목 선택으로</button>
+        </div>
+      </div>
+      <div class="col">
+        <section class="card share-card">
+          <h2 class="h2">공유 요약</h2>
+          <p class="fine">길게 눌러 복사하거나 아래 버튼을 누르세요.</p>
+          <textarea id="share-text" class="share-text" readonly rows="8" aria-label="공유 요약 텍스트"></textarea>
+          <button id="btn-copy" class="btn block" type="button">요약 복사</button>
+          <p id="copy-note" class="fine" role="status"></p>
+        </section>
+        <section class="cta" id="result-cta"></section>
+      </div>
+    </div>
+  </section>
+</main>
+<script>
+(function(){
+'use strict';
+var SUBJECTS = [
+ {
+  "code": "ko",
+  "name": "국어",
+  "color": "#2F6FED"
+ },
+ {
+  "code": "en",
+  "name": "영어문법",
+  "color": "#C2410C"
+ },
+ {
+  "code": "admin",
+  "name": "행정학",
+  "color": "#0E8A5F"
+ },
+ {
+  "code": "law",
+  "name": "행정법",
+  "color": "#7C3AED"
+ },
+ {
+  "code": "comp",
+  "name": "컴퓨터일반",
+  "color": "#B45309"
+ },
+ {
+  "code": "sec",
+  "name": "정보보호론",
+  "color": "#0E7490"
+ }
+];
+var ITEMS = [
+ {
+  "id": "ko01",
+  "s": "ko",
+  "t": "ox",
+  "a": "X",
+  "q": "'국물'은 [궁물]로 발음하므로 '궁물'로 적는다.",
+  "exp": "표기는 형태를 밝혀 '국물'로 적는다. 비음화 같은 음운 변동은 표기에 반영하지 않는다.",
+  "src": "2027 9급 국어 기본서 · 부록 B OX 120제"
+ },
+ {
+  "id": "ko02",
+  "s": "ko",
+  "t": "ox",
+  "a": "O",
+  "q": "'오랜만에'가 바른 표기이다.",
+  "exp": "'오랜만'이 원형인 바른 형태다.",
+  "src": "2027 9급 국어 기본서 · 부록 B OX 120제"
+ },
+ {
+  "id": "ko03",
+  "s": "ko",
+  "t": "ox",
+  "a": "X",
+  "q": "'뵈요'가 바른 표기이다.",
+  "exp": "'뵈어요'의 준말 '봬요'가 바른 표기다.",
+  "src": "2027 9급 국어 기본서 · 부록 B OX 120제"
+ },
+ {
+  "id": "ko04",
+  "s": "ko",
+  "t": "ox",
+  "a": "X",
+  "q": "'갈지 모르겠다'의 '지'는 의존 명사이다.",
+  "exp": "'갈지'의 '지'는 어미 '-ㄹ지'다. 의존 명사 '지'는 '간 지 오래다'처럼 경과를 나타낼 때 쓴다.",
+  "src": "2027 9급 국어 기본서 · 부록 B OX 120제"
+ },
+ {
+  "id": "ko05",
+  "s": "ko",
+  "t": "ox",
+  "a": "O",
+  "q": "'좋아[조아]'는 ㅎ 탈락이다.",
+  "exp": "모음 앞 '좋아'는 ㅎ이 탈락한다. 자음 앞 '좋고[조코]'는 거센소리되기(축약)이다.",
+  "src": "2027 9급 국어 기본서 · 부록 B OX 120제"
+ },
+ {
+  "id": "ko06",
+  "s": "ko",
+  "t": "ox",
+  "a": "X",
+  "q": "'학교[학꾜]'는 첨가이다.",
+  "exp": "받침 뒤 된소리되기(경음화)로, 음운 교체다.",
+  "src": "2027 9급 국어 기본서 · 부록 B OX 120제"
+ },
+ {
+  "id": "ko07",
+  "s": "ko",
+  "t": "ox",
+  "a": "O",
+  "q": "조사는 문법 형태소이다.",
+  "exp": "자립성은 없지만 문법적 기능만 하는 문법 형태소다.",
+  "src": "2027 9급 국어 기본서 · 부록 B OX 120제"
+ },
+ {
+  "id": "ko08",
+  "s": "ko",
+  "t": "ox",
+  "a": "O",
+  "q": "관형사는 활용하지 않는다.",
+  "exp": "관형사는 형태가 변하지 않는 불변어다.",
+  "src": "2027 9급 국어 기본서 · 부록 B OX 120제"
+ },
+ {
+  "id": "ko09",
+  "s": "ko",
+  "t": "ox",
+  "a": "O",
+  "q": "'맨손'의 '맨'은 접두사이다.",
+  "exp": "'맨-'은 체언 앞에 붙는 접두사다.",
+  "src": "2027 9급 국어 기본서 · 부록 B OX 120제"
+ },
+ {
+  "id": "ko10",
+  "s": "ko",
+  "t": "ox",
+  "a": "X",
+  "q": "'동생에게'의 '에게'는 목적어 표지이다.",
+  "exp": "'에게'는 부사격 조사다. 목적격 조사는 '을/를'이다.",
+  "src": "2027 9급 국어 기본서 · 부록 B OX 120제"
+ },
+ {
+  "id": "ko11",
+  "s": "ko",
+  "t": "ox",
+  "a": "X",
+  "q": "기안문에서 수신자는 제목에 적는다.",
+  "exp": "수신자는 제목이 아니라 두문(수신란)에 적는다.",
+  "src": "2027 9급 국어 기본서 · 부록 B OX 120제"
+ },
+ {
+  "id": "ko12",
+  "s": "ko",
+  "t": "ox",
+  "a": "X",
+  "q": "'고배를 마시다'는 큰 성공을 거두었다는 뜻이다.",
+  "exp": "'고배를 마시다'는 실패를 맛봄을 뜻한다.",
+  "src": "2027 9급 국어 기본서 · 부록 B OX 120제"
+ },
+ {
+  "id": "ko13",
+  "s": "ko",
+  "t": "ox",
+  "a": "O",
+  "q": "'발생되다'보다 '발생하다'가 간결하다.",
+  "exp": "이중 피동 '발생되다' 대신 '발생하다'를 쓴다.",
+  "src": "2027 9급 국어 기본서 · 부록 B OX 120제"
+ },
+ {
+  "id": "ko14",
+  "s": "ko",
+  "t": "fill",
+  "a": [
+   "소리대로"
+  ],
+  "q": "한글 맞춤법은 ( ) 적되 어법에 맞도록 함을 원칙으로 한다.",
+  "exp": "한글 맞춤법 총칙 제1항의 원칙이다.",
+  "src": "2027 9급 국어 기본서 · 부록 B OX 120제"
+ },
+ {
+  "id": "ko15",
+  "s": "ko",
+  "t": "fill",
+  "a": [
+   "며칠"
+  ],
+  "q": "'몇일'의 바른 표기는 ( )이다.",
+  "exp": "소리대로 적는 원칙에 따라 '며칠'로 적는다.",
+  "src": "2027 9급 국어 기본서 · 부록 B OX 120제"
+ },
+ {
+  "id": "ko16",
+  "s": "ko",
+  "t": "fill",
+  "a": [
+   "금세"
+  ],
+  "q": "'금시에'가 줄어든 말의 바른 표기는 ( )이다.",
+  "exp": "'금새'가 아니라 '금세'가 바른 표기다.",
+  "src": "2027 9급 국어 기본서 · 부록 B OX 120제"
+ },
+ {
+  "id": "ko17",
+  "s": "ko",
+  "t": "fill",
+  "a": [
+   "봬요"
+  ],
+  "q": "'뵈어요'의 준말 바른 표기는 ( )이다.",
+  "exp": "'뵈요'가 아니라 '봬요'다.",
+  "src": "2027 9급 국어 기본서 · 부록 B OX 120제"
+ },
+ {
+  "id": "ko18",
+  "s": "ko",
+  "t": "fill",
+  "a": [
+   "거센소리되기",
+   "축약",
+   "거센소리되기(축약)"
+  ],
+  "q": "'좋고[조코]'에서 나타나는 음운 변동은 ( )이다.",
+  "exp": "ㅎ과 ㄱ이 만나 ㅋ으로 바뀌는 거센소리되기(축약)다.",
+  "src": "2027 9급 국어 기본서 · 부록 B OX 120제"
+ },
+ {
+  "id": "ko19",
+  "s": "ko",
+  "t": "fill",
+  "a": [
+   "서술절"
+  ],
+  "q": "'코끼리는 코가 길다'에서 '코가 길다'는 ( )이다.",
+  "exp": "이중 주어문에서 '코가 길다'는 서술절이다.",
+  "src": "2027 9급 국어 기본서 · 부록 B OX 120제"
+ },
+ {
+  "id": "ko20",
+  "s": "ko",
+  "t": "fill",
+  "a": [
+   "오늘"
+  ],
+  "q": "공문서에서 '금일'은 ( )로 고쳐 쓴다.",
+  "exp": "공문서에서는 '금일' 대신 쉬운 말 '오늘'을 쓴다.",
+  "src": "2027 9급 국어 기본서 · 부록 B OX 120제"
+ },
+ {
+  "id": "en01",
+  "s": "en",
+  "t": "ox",
+  "a": "X",
+  "q": "The number of tourists have increased.",
+  "exp": "`the number of` + 복수명사는 '~의 수'라 단수 동사 has로 받는다. (`a number of`는 복수 동사)",
+  "src": "2027 9급 영어 문법 완전정복 · PART 7 치트시트"
+ },
+ {
+  "id": "en02",
+  "s": "en",
+  "t": "ox",
+  "a": "O",
+  "q": "Each of the students has a laptop.",
+  "exp": "`each / every / one of` + 복수명사는 항상 단수 동사로 받는다.",
+  "src": "2027 9급 영어 문법 완전정복 · PART 7 치트시트"
+ },
+ {
+  "id": "en03",
+  "s": "en",
+  "t": "ox",
+  "a": "O",
+  "q": "One of the books that were recommended is here.",
+  "exp": "관계절 동사는 books에 맞춰 복수(were), 주어 One은 단수(is)로 받는다.",
+  "src": "2027 9급 영어 문법 완전정복 · PART 7 치트시트"
+ },
+ {
+  "id": "en04",
+  "s": "en",
+  "t": "ox",
+  "a": "O",
+  "q": "Neither he nor I am wrong.",
+  "exp": "`neither A nor B`는 뒤의 명사(B)에 일치시킨다 → I am.",
+  "src": "2027 9급 영어 문법 완전정복 · PART 7 치트시트"
+ },
+ {
+  "id": "en05",
+  "s": "en",
+  "t": "ox",
+  "a": "O",
+  "q": "The actor, as well as his manager, has arrived.",
+  "exp": "`A as well as B`는 앞의 주어 A에 일치시킨다 → has.",
+  "src": "2027 9급 영어 문법 완전정복 · PART 7 치트시트"
+ },
+ {
+  "id": "en06",
+  "s": "en",
+  "t": "ox",
+  "a": "O",
+  "q": "She suggested that he be on time.",
+  "exp": "suggest 뒤 that절은 `(should) be` 형태로 쓴다.",
+  "src": "2027 9급 영어 문법 완전정복 · PART 7 치트시트"
+ },
+ {
+  "id": "en07",
+  "s": "en",
+  "t": "ox",
+  "a": "O",
+  "q": "I have been to Paris.",
+  "exp": "have been to는 '가 본 적 있다'. have gone to는 '가서 지금 없다'.",
+  "src": "2027 9급 영어 문법 완전정복 · PART 7 치트시트"
+ },
+ {
+  "id": "en08",
+  "s": "en",
+  "t": "ox",
+  "a": "X",
+  "q": "He has went home.",
+  "exp": "have 뒤에는 과거분사가 온다 → gone.",
+  "src": "2027 9급 영어 문법 완전정복 · PART 7 치트시트"
+ },
+ {
+  "id": "en09",
+  "s": "en",
+  "t": "ox",
+  "a": "X",
+  "q": "The room is cleaning now.",
+  "exp": "방이 청소되는 중이므로 수동 진행 `is being cleaned`가 맞다.",
+  "src": "2027 9급 영어 문법 완전정복 · PART 7 치트시트"
+ },
+ {
+  "id": "en10",
+  "s": "en",
+  "t": "ox",
+  "a": "X",
+  "q": "He was made work all night.",
+  "exp": "사역동사 make의 수동태는 to부정사를 쓴다 → be made to work.",
+  "src": "2027 9급 영어 문법 완전정복 · PART 7 치트시트"
+ },
+ {
+  "id": "en11",
+  "s": "en",
+  "t": "ox",
+  "a": "X",
+  "q": "I am used to get up early.",
+  "exp": "`be used to + 동명사(getting)`는 '~에 익숙하다'. `used to + 동사원형`은 과거 습관.",
+  "src": "2027 9급 영어 문법 완전정복 · PART 7 치트시트"
+ },
+ {
+  "id": "en12",
+  "s": "en",
+  "t": "ox",
+  "a": "X",
+  "q": "The movie was bored.",
+  "exp": "사람이 느끼는 감정은 bored, 사물·영화는 boring이다.",
+  "src": "2027 9급 영어 문법 완전정복 · PART 7 치트시트"
+ },
+ {
+  "id": "en13",
+  "s": "en",
+  "t": "ox",
+  "a": "X",
+  "q": "If I would have known, I would have called.",
+  "exp": "가정법 과거완료의 if절은 had p.p. → If I had known.",
+  "src": "2027 9급 영어 문법 완전정복 · PART 7 치트시트"
+ },
+ {
+  "id": "en14",
+  "s": "en",
+  "t": "fill",
+  "a": [
+   "is"
+  ],
+  "q": "The number of students ___ (is/are).",
+  "exp": "`the number of`는 '~의 수'라 단수 동사 is.",
+  "src": "2027 9급 영어 문법 완전정복 · PART 7 치트시트"
+ },
+ {
+  "id": "en15",
+  "s": "en",
+  "t": "fill",
+  "a": [
+   "has"
+  ],
+  "q": "Each of them ___ (has/have).",
+  "exp": "each는 항상 단수 취급 → has.",
+  "src": "2027 9급 영어 문법 완전정복 · PART 7 치트시트"
+ },
+ {
+  "id": "en16",
+  "s": "en",
+  "t": "fill",
+  "a": [
+   "am"
+  ],
+  "q": "Neither he nor I ___ (am/are).",
+  "exp": "`neither A nor B`는 B에 일치 → I am.",
+  "src": "2027 9급 영어 문법 완전정복 · PART 7 치트시트"
+ },
+ {
+  "id": "en17",
+  "s": "en",
+  "t": "fill",
+  "a": [
+   "gone"
+  ],
+  "q": "He has ___ (went/gone) home.",
+  "exp": "현재완료 have + 과거분사 gone.",
+  "src": "2027 9급 영어 문법 완전정복 · PART 7 치트시트"
+ },
+ {
+  "id": "en18",
+  "s": "en",
+  "t": "fill",
+  "a": [
+   "arrives"
+  ],
+  "q": "We will start when he ___ (arrives/will arrive).",
+  "exp": "시간 부사절에서는 현재시제가 미래를 대신한다.",
+  "src": "2027 9급 영어 문법 완전정복 · PART 7 치트시트"
+ },
+ {
+  "id": "en19",
+  "s": "en",
+  "t": "fill",
+  "a": [
+   "being cleaned"
+  ],
+  "q": "The room is ___ (cleaning/being cleaned).",
+  "exp": "수동 진행은 `be being p.p.` → is being cleaned.",
+  "src": "2027 9급 영어 문법 완전정복 · PART 7 치트시트"
+ },
+ {
+  "id": "en20",
+  "s": "en",
+  "t": "fill",
+  "a": [
+   "getting"
+  ],
+  "q": "I am used to ___ (get/getting) up early.",
+  "exp": "`be used to + 동명사` → getting.",
+  "src": "2027 9급 영어 문법 완전정복 · PART 7 치트시트"
+ },
+ {
+  "id": "admin01",
+  "s": "admin",
+  "t": "ox",
+  "a": "O",
+  "q": "굿나우는 「정치와 행정」에서 정치와 행정을 구분하였다.",
+  "exp": "굿나우는 「정치와 행정」에서 정치와 행정을 구분했다.",
+  "src": "2027 9급 행정학 기본서 · 부록 4 OX 620제"
+ },
+ {
+  "id": "admin02",
+  "s": "admin",
+  "t": "ox",
+  "a": "X",
+  "q": "경로의존성은 합리적 선택 제도주의의 핵심이다.",
+  "exp": "경로의존성은 역사적 제도주의의 핵심 개념이다.",
+  "src": "2027 9급 행정학 기본서 · 부록 4 OX 620제"
+ },
+ {
+  "id": "admin03",
+  "s": "admin",
+  "t": "ox",
+  "a": "O",
+  "q": "공공재는 비경합성과 비배제성을 가진다.",
+  "exp": "공공재의 두 성질이다.",
+  "src": "2027 9급 행정학 기본서 · 부록 4 OX 620제"
+ },
+ {
+  "id": "admin04",
+  "s": "admin",
+  "t": "ox",
+  "a": "X",
+  "q": "정보 비대칭에서 계약 후의 문제는 역선택이다.",
+  "exp": "계약 후는 도덕적 해이, 계약 전은 역선택이다.",
+  "src": "2027 9급 행정학 기본서 · 부록 4 OX 620제"
+ },
+ {
+  "id": "admin05",
+  "s": "admin",
+  "t": "ox",
+  "a": "X",
+  "q": "소득세 인상은 분배정책이다.",
+  "exp": "계층 간 자원을 이전하는 재분배정책이다.",
+  "src": "2027 9급 행정학 기본서 · 부록 4 OX 620제"
+ },
+ {
+  "id": "admin06",
+  "s": "admin",
+  "t": "ox",
+  "a": "X",
+  "q": "만족모형은 최적 대안을 찾을 때까지 탐색한다.",
+  "exp": "만족모형은 만족 수준에서 탐색을 중단한다.",
+  "src": "2027 9급 행정학 기본서 · 부록 4 OX 620제"
+ },
+ {
+  "id": "admin07",
+  "s": "admin",
+  "t": "ox",
+  "a": "X",
+  "q": "처리·확산은 내적 타당성 저해요인이다.",
+  "exp": "처리·확산은 외적 타당성 저해요인이다.",
+  "src": "2027 9급 행정학 기본서 · 부록 4 OX 620제"
+ },
+ {
+  "id": "admin08",
+  "s": "admin",
+  "t": "ox",
+  "a": "O",
+  "q": "통솔범위가 좁으면 계층이 많아진다.",
+  "exp": "통솔범위가 좁을수록 계층 수가 많아진다.",
+  "src": "2027 9급 행정학 기본서 · 부록 4 OX 620제"
+ },
+ {
+  "id": "admin09",
+  "s": "admin",
+  "t": "ox",
+  "a": "O",
+  "q": "허즈버그의 동기요인에는 성취·인정·일 자체·책임·성장이 있다.",
+  "exp": "허즈버그의 동기요인 예다.",
+  "src": "2027 9급 행정학 기본서 · 부록 4 OX 620제"
+ },
+ {
+  "id": "admin10",
+  "s": "admin",
+  "t": "ox",
+  "a": "X",
+  "q": "직위분류제는 사람 중심이다.",
+  "exp": "직위분류제는 직무 중심, 계급제가 사람 중심이다.",
+  "src": "2027 9급 행정학 기본서 · 부록 4 OX 620제"
+ },
+ {
+  "id": "admin11",
+  "s": "admin",
+  "t": "ox",
+  "a": "O",
+  "q": "대표관료제는 관료 구성이 사회와 유사해야 한다고 본다.",
+  "exp": "대표관료제의 기본 논리다.",
+  "src": "2027 9급 행정학 기본서 · 부록 4 OX 620제"
+ },
+ {
+  "id": "admin12",
+  "s": "admin",
+  "t": "ox",
+  "a": "O",
+  "q": "한정성 원칙의 예외는 전용·이용·이월 등이다.",
+  "exp": "한정성 원칙의 예외가 전용·이용·이월 등이다.",
+  "src": "2027 9급 행정학 기본서 · 부록 4 OX 620제"
+ },
+ {
+  "id": "admin13",
+  "s": "admin",
+  "t": "ox",
+  "a": "X",
+  "q": "감사원은 국회 소속이다.",
+  "exp": "감사원은 대통령 소속이다.",
+  "src": "2027 9급 행정학 기본서 · 부록 4 OX 620제"
+ },
+ {
+  "id": "admin14",
+  "s": "admin",
+  "t": "fill",
+  "a": [
+   "정책의 창",
+   "정책의창"
+  ],
+  "q": "문제·정책·정치의 세 흐름이 결합하는 순간은 ( )이다.",
+  "exp": "킹던의 정책의 창(policy window)이다.",
+  "src": "2027 9급 행정학 기본서 · 부록 23 백지 테스트"
+ },
+ {
+  "id": "admin15",
+  "s": "admin",
+  "t": "fill",
+  "a": [
+   "고객"
+  ],
+  "q": "편익 집중·비용 분산은 Wilson의 ( ) 정치이다.",
+  "exp": "고객 정치는 편익 집중·비용 분산이다.",
+  "src": "2027 9급 행정학 기본서 · 부록 23 백지 테스트"
+ },
+ {
+  "id": "admin16",
+  "s": "admin",
+  "t": "fill",
+  "a": [
+   "쓰레기통"
+  ],
+  "q": "조직화된 무질서와 우연적 결합을 강조하는 모형은 ( )모형이다.",
+  "exp": "쓰레기통모형(garbage can model)이다.",
+  "src": "2027 9급 행정학 기본서 · 부록 23 백지 테스트"
+ },
+ {
+  "id": "admin17",
+  "s": "admin",
+  "t": "fill",
+  "a": [
+   "합법"
+  ],
+  "q": "베버가 본 관료제의 지배 유형은 ( )적 지배이다.",
+  "exp": "베버는 관료제를 합법적 지배의 순수한 형태로 보았다.",
+  "src": "2027 9급 행정학 기본서 · 부록 23 백지 테스트"
+ },
+ {
+  "id": "admin18",
+  "s": "admin",
+  "t": "fill",
+  "a": [
+   "1",
+   "1년",
+   "일"
+  ],
+  "q": "시보 임용기간은 원칙 ( )년이다.",
+  "exp": "시보 임용기간은 원칙 1년, 6개월 이상 근무하면 정규 임용된다.",
+  "src": "2027 9급 행정학 기본서 · 부록 23 백지 테스트"
+ },
+ {
+  "id": "admin19",
+  "s": "admin",
+  "t": "fill",
+  "a": [
+   "120",
+   "120일"
+  ],
+  "q": "예산안은 회계연도 개시 ( )일 전까지 국회에 제출한다.",
+  "exp": "국가재정법 제40조: 개시 120일 전 제출, 국회는 30일 전까지 의결.",
+  "src": "2027 9급 행정학 기본서 · 부록 23 백지 테스트"
+ },
+ {
+  "id": "admin20",
+  "s": "admin",
+  "t": "fill",
+  "a": [
+   "19.24",
+   "19.24%"
+  ],
+  "q": "보통교부세의 재원은 내국세의 ( )% 중 97%이다.",
+  "exp": "보통교부세 재원은 내국세 총액의 19.24% 중 97%다.",
+  "src": "2027 9급 행정학 기본서 · 부록 23 백지 테스트"
+ },
+ {
+  "id": "law01",
+  "s": "law",
+  "t": "ox",
+  "a": "X",
+  "q": "판례는 전부유보설을 취한다.",
+  "exp": "판례는 중요사항유보설을 취한다.",
+  "src": "2027 9급 행정법 기본서 · 부록 9 기출 키워드 OX 200"
+ },
+ {
+  "id": "law02",
+  "s": "law",
+  "t": "ox",
+  "a": "O",
+  "q": "비례원칙은 기속행위에도 적용된다.",
+  "exp": "비례원칙은 재량행위뿐 아니라 기속행위에도 적용된다.",
+  "src": "2027 9급 행정법 기본서 · 부록 9 기출 키워드 OX 200"
+ },
+ {
+  "id": "law03",
+  "s": "law",
+  "t": "ox",
+  "a": "X",
+  "q": "대기배출시설 설치허가는 중대한 공익상 필요 없이 거부할 수 있다.",
+  "exp": "원칙적으로 허가하여야 하고, 중대한 공익상 필요가 있을 때에만 거부할 수 있다.",
+  "src": "2027 9급 행정법 기본서 · 부록 9 기출 키워드 OX 200"
+ },
+ {
+  "id": "law04",
+  "s": "law",
+  "t": "ox",
+  "a": "O",
+  "q": "부담은 독립하여 취소소송으로 다툴 수 있다.",
+  "exp": "판례는 부담만 독립쟁송을 인정한다.",
+  "src": "2027 9급 행정법 기본서 · 부록 9 기출 키워드 OX 200"
+ },
+ {
+  "id": "law05",
+  "s": "law",
+  "t": "ox",
+  "a": "X",
+  "q": "실효는 취소처분을 해야 발생한다.",
+  "exp": "실효는 기간 경과 등으로 당연히 효력이 소멸한다.",
+  "src": "2027 9급 행정법 기본서 · 부록 9 기출 키워드 OX 200"
+ },
+ {
+  "id": "law06",
+  "s": "law",
+  "t": "ox",
+  "a": "O",
+  "q": "도시관리계획 결정은 처분으로 취소소송의 대상이다.",
+  "exp": "판례는 도시관리계획 결정을 처분으로 본다.",
+  "src": "2027 9급 행정법 기본서 · 부록 9 기출 키워드 OX 200"
+ },
+ {
+  "id": "law07",
+  "s": "law",
+  "t": "ox",
+  "a": "X",
+  "q": "행정지도에 따르지 않은 것을 이유로 불이익 조치를 할 수 있다.",
+  "exp": "행정절차법 제48조 제2항은 불이익 조치를 금지한다.",
+  "src": "2027 9급 행정법 기본서 · 부록 9 기출 키워드 OX 200"
+ },
+ {
+  "id": "law08",
+  "s": "law",
+  "t": "ox",
+  "a": "O",
+  "q": "정보공개법상 비공개 대상 정보는 8가지이다.",
+  "exp": "정보공개법 제9조 제1항의 비공개 대상 정보는 8가지다.",
+  "src": "2027 9급 행정법 기본서 · 부록 9 기출 키워드 OX 200"
+ },
+ {
+  "id": "law09",
+  "s": "law",
+  "t": "ox",
+  "a": "X",
+  "q": "이행강제금은 과거의 위반에 대한 제재이다.",
+  "exp": "이행강제금은 장래의 의무 이행을 위한 간접강제다.",
+  "src": "2027 9급 행정법 기본서 · 부록 9 기출 키워드 OX 200"
+ },
+ {
+  "id": "law10",
+  "s": "law",
+  "t": "ox",
+  "a": "O",
+  "q": "과태료는 행정질서벌로서 전과가 되지 않는다.",
+  "exp": "과태료는 질서위반행위규제법에 따른 행정질서벌이다.",
+  "src": "2027 9급 행정법 기본서 · 부록 9 기출 키워드 OX 200"
+ },
+ {
+  "id": "law11",
+  "s": "law",
+  "t": "ox",
+  "a": "X",
+  "q": "손실보상은 위법한 행위에 대한 보상이다.",
+  "exp": "손실보상은 적법한 공용침해에 대한 보상이고, 위법한 행위는 국가배상 문제다.",
+  "src": "2027 9급 행정법 기본서 · 부록 9 기출 키워드 OX 200"
+ },
+ {
+  "id": "law12",
+  "s": "law",
+  "t": "ox",
+  "a": "X",
+  "q": "거부처분에 대한 의무이행심판에는 청구기간 제한이 없다.",
+  "exp": "거부처분 의무이행심판에는 청구기간이 적용된다. 기간 제한이 없는 것은 무효등확인심판과 부작위에 대한 의무이행심판이다.",
+  "src": "2027 9급 행정법 기본서 · 부록 9 기출 키워드 OX 200"
+ },
+ {
+  "id": "law13",
+  "s": "law",
+  "t": "ox",
+  "a": "O",
+  "q": "취소소송의 피고는 원칙적으로 처분청이다.",
+  "exp": "행정소송법 제13조: 취소소송의 피고는 원칙적으로 처분청이다.",
+  "src": "2027 9급 행정법 기본서 · 부록 9 기출 키워드 OX 200"
+ },
+ {
+  "id": "law14",
+  "s": "law",
+  "t": "fill",
+  "a": [
+   "법률"
+  ],
+  "q": "행정기본법 제8조에 따라 국민의 권리를 제한하거나 의무를 부과하는 경우에는 ( )에 근거하여야 한다.",
+  "exp": "행정기본법 제8조의 법률유보 원칙이다.",
+  "src": "2027 9급 행정법 기본서 · 부록 8 조문 빈칸 150"
+ },
+ {
+  "id": "law15",
+  "s": "law",
+  "t": "fill",
+  "a": [
+   "고지"
+  ],
+  "q": "처분은 특별한 규정이 없거나 당사자에게 ( )되지 아니하였을 때에는 효력이 발생하지 않는다(제15조).",
+  "exp": "행정기본법 제15조: 상대방 있는 처분은 고지되어야 효력이 발생한다.",
+  "src": "2027 9급 행정법 기본서 · 부록 8 조문 빈칸 150"
+ },
+ {
+  "id": "law16",
+  "s": "law",
+  "t": "fill",
+  "a": [
+   "5",
+   "5년"
+  ],
+  "q": "제재처분은 위반행위가 종료된 날부터 ( )년이 지나면 할 수 없다(제23조 제1항).",
+  "exp": "행정기본법 제23조 제1항의 제재처분 제척기간은 5년이다.",
+  "src": "2027 9급 행정법 기본서 · 부록 8 조문 빈칸 150"
+ },
+ {
+  "id": "law17",
+  "s": "law",
+  "t": "fill",
+  "a": [
+   "30",
+   "30일"
+  ],
+  "q": "처분에 이의가 있는 당사자는 처분을 받은 날부터 ( )일 이내에 해당 행정청에 이의신청을 할 수 있다(제36조).",
+  "exp": "행정기본법 제36조의 이의신청 기간은 30일이다.",
+  "src": "2027 9급 행정법 기본서 · 부록 8 조문 빈칸 150"
+ },
+ {
+  "id": "law18",
+  "s": "law",
+  "t": "fill",
+  "a": [
+   "민법"
+  ],
+  "q": "행정에 관한 기간의 계산에 관하여 이 법 또는 다른 법령등에 특별한 규정이 없으면 ( )을/를 준용한다(제6조).",
+  "exp": "행정기본법 제6조는 기간 계산에 민법을 준용한다.",
+  "src": "2027 9급 행정법 기본서 · 부록 8 조문 빈칸 150"
+ },
+ {
+  "id": "law19",
+  "s": "law",
+  "t": "fill",
+  "a": [
+   "이행"
+  ],
+  "q": "이행강제금을 부과하기 전에는 적절한 ( )기간을 정하여 문서로 계고하여야 한다(제31조 제3항).",
+  "exp": "행정기본법 제31조 제3항의 이행기간 계고 절차다.",
+  "src": "2027 9급 행정법 기본서 · 부록 8 조문 빈칸 150"
+ },
+ {
+  "id": "law20",
+  "s": "law",
+  "t": "fill",
+  "a": [
+   "상한"
+  ],
+  "q": "과징금의 근거가 되는 법률에는 부과·징수 주체, 부과 사유, ( )액 등을 명확하게 규정하여야 한다(제28조 제2항).",
+  "exp": "행정기본법 제28조 제2항: 과징금 법률에는 상한액을 규정해야 한다.",
+  "src": "2027 9급 행정법 기본서 · 부록 8 조문 빈칸 150"
+ },
+ {
+  "id": "comp01",
+  "s": "comp",
+  "t": "ox",
+  "a": "X",
+  "q": "IEEE 754 정규화 수의 가수 맨 앞 숨은 비트는 항상 0이다.",
+  "exp": "정규화 수의 숨은 비트는 항상 1이다.",
+  "src": "2027 9급 컴퓨터일반 기본서 · PART 7 OX 300제"
+ },
+ {
+  "id": "comp02",
+  "s": "comp",
+  "t": "ox",
+  "a": "O",
+  "q": "드모르간의 정리에 따르면 (A + B)' = A'·B'이다.",
+  "exp": "드모르간의 정리다.",
+  "src": "2027 9급 컴퓨터일반 기본서 · PART 7 OX 300제"
+ },
+ {
+  "id": "comp03",
+  "s": "comp",
+  "t": "ox",
+  "a": "X",
+  "q": "프로세스가 입출력을 요청하면 준비 상태로 전이한다.",
+  "exp": "I/O 요청은 실행 → 대기 상태로 전이한다.",
+  "src": "2027 9급 컴퓨터일반 기본서 · PART 7 OX 300제"
+ },
+ {
+  "id": "comp04",
+  "s": "comp",
+  "t": "ox",
+  "a": "O",
+  "q": "RR에서 시간 할당량이 작을수록 문맥 교환 오버헤드가 커진다.",
+  "exp": "시간 할당량이 작으면 문맥 교환이 잦아 오버헤드가 커진다.",
+  "src": "2027 9급 컴퓨터일반 기본서 · PART 7 OX 300제"
+ },
+ {
+  "id": "comp05",
+  "s": "comp",
+  "t": "ox",
+  "a": "X",
+  "q": "이진 탐색은 정렬되지 않은 배열에서도 O(log n)에 수행된다.",
+  "exp": "이진 탐색은 정렬된 배열을 전제로 한다.",
+  "src": "2027 9급 컴퓨터일반 기본서 · PART 7 OX 300제"
+ },
+ {
+  "id": "comp06",
+  "s": "comp",
+  "t": "ox",
+  "a": "O",
+  "q": "BST를 중위 순회하면 오름차순으로 정렬된 값이 나온다.",
+  "exp": "이진 탐색 트리의 중위 순회는 오름차순 정렬이다.",
+  "src": "2027 9급 컴퓨터일반 기본서 · PART 7 OX 300제"
+ },
+ {
+  "id": "comp07",
+  "s": "comp",
+  "t": "ox",
+  "a": "X",
+  "q": "ER 모델의 1:N 관계는 1쪽 릴레이션에 N쪽의 기본키를 외래키로 넣는다.",
+  "exp": "N쪽 릴레이션에 1쪽의 기본키를 외래키로 넣는다.",
+  "src": "2027 9급 컴퓨터일반 기본서 · PART 7 OX 300제"
+ },
+ {
+  "id": "comp08",
+  "s": "comp",
+  "t": "ox",
+  "a": "O",
+  "q": "HAVING 절은 그룹화 후에 그룹 단위로 적용된다.",
+  "exp": "WHERE는 그룹 전 행 단위, HAVING은 그룹 후 그룹 단위로 적용된다.",
+  "src": "2027 9급 컴퓨터일반 기본서 · PART 7 OX 300제"
+ },
+ {
+  "id": "comp09",
+  "s": "comp",
+  "t": "ox",
+  "a": "X",
+  "q": "Java String의 == 연산자는 문자열 내용을 비교한다.",
+  "exp": "==는 참조 비교이고, 내용 비교는 equals()다.",
+  "src": "2027 9급 컴퓨터일반 기본서 · PART 7 OX 300제"
+ },
+ {
+  "id": "comp10",
+  "s": "comp",
+  "t": "ox",
+  "a": "O",
+  "q": "Python 문자열은 불변이다.",
+  "exp": "Python의 str은 불변 객체다.",
+  "src": "2027 9급 컴퓨터일반 기본서 · PART 7 OX 300제"
+ },
+ {
+  "id": "comp11",
+  "s": "comp",
+  "t": "ox",
+  "a": "X",
+  "q": "127.0.0.1은 브로드캐스트 주소이다.",
+  "exp": "127.0.0.1은 루프백 주소다.",
+  "src": "2027 9급 컴퓨터일반 기본서 · PART 7 OX 300제"
+ },
+ {
+  "id": "comp12",
+  "s": "comp",
+  "t": "ox",
+  "a": "O",
+  "q": "HTTP는 상태를 저장하지 않는 비상태(stateless) 프로토콜이다.",
+  "exp": "HTTP는 무상태 프로토콜이다.",
+  "src": "2027 9급 컴퓨터일반 기본서 · PART 7 OX 300제"
+ },
+ {
+  "id": "comp13",
+  "s": "comp",
+  "t": "ox",
+  "a": "X",
+  "q": "TCP 연결 해제는 3-way handshake로 한다.",
+  "exp": "연결은 3-way, 해제는 4-way handshake로 한다.",
+  "src": "2027 9급 컴퓨터일반 기본서 · PART 7 OX 300제"
+ },
+ {
+  "id": "comp14",
+  "s": "comp",
+  "t": "fill",
+  "a": [
+   "127"
+  ],
+  "q": "8비트 2의 보수로 표현할 수 있는 가장 큰 정수는 ( )이다.",
+  "exp": "8비트 2의 보수 범위는 −128 ~ 127이다.",
+  "src": "2027 9급 컴퓨터일반 기본서 · PART 7 5분 치트시트"
+ },
+ {
+  "id": "comp15",
+  "s": "comp",
+  "t": "fill",
+  "a": [
+   "8"
+  ],
+  "q": "IEEE 754 단정도는 부호 1비트, 지수 ( )비트, 가수 23비트로 구성된다.",
+  "exp": "단정도는 1+8+23, 바이어스 127이다.",
+  "src": "2027 9급 컴퓨터일반 기본서 · PART 7 5분 치트시트"
+ },
+ {
+  "id": "comp16",
+  "s": "comp",
+  "t": "fill",
+  "a": [
+   "환형"
+  ],
+  "q": "교착상태의 네 필요조건은 상호배제, 점유와 대기, 비선점, ( ) 대기이다.",
+  "exp": "네 조건이 모두 성립해야 교착상태의 필요조건이 갖춰진다.",
+  "src": "2027 9급 컴퓨터일반 기본서 · PART 7 5분 치트시트"
+ },
+ {
+  "id": "comp17",
+  "s": "comp",
+  "t": "fill",
+  "a": [
+   "11"
+  ],
+  "q": "페이지 크기가 2KB이면 페이지 오프셋은 ( )비트이다.",
+  "exp": "2KB = 2^11바이트이므로 오프셋은 11비트다.",
+  "src": "2027 9급 컴퓨터일반 기본서 · PART 7 5분 치트시트"
+ },
+ {
+  "id": "comp18",
+  "s": "comp",
+  "t": "fill",
+  "a": [
+   "48"
+  ],
+  "q": "MAC 주소는 ( )비트이다.",
+  "exp": "MAC 주소는 48비트다.",
+  "src": "2027 9급 컴퓨터일반 기본서 · PART 7 5분 치트시트"
+ },
+ {
+  "id": "comp19",
+  "s": "comp",
+  "t": "fill",
+  "a": [
+   "SYN+ACK",
+   "SYN ACK",
+   "SYN/ACK",
+   "SYNACK"
+  ],
+  "q": "TCP 3-way handshake는 SYN → ( ) → ACK 순서이다.",
+  "exp": "SYN → SYN+ACK → ACK 순서다.",
+  "src": "2027 9급 컴퓨터일반 기본서 · PART 7 5분 치트시트"
+ },
+ {
+  "id": "comp20",
+  "s": "comp",
+  "t": "fill",
+  "a": [
+   "1",
+   "1개"
+  ],
+  "q": "최소 신장 트리의 간선 수는 V − ( )이다.",
+  "exp": "정점 V개면 최소 신장 트리의 간선은 V−1개다.",
+  "src": "2027 9급 컴퓨터일반 기본서 · PART 7 5분 치트시트"
+ },
+ {
+  "id": "sec01",
+  "s": "sec",
+  "t": "ox",
+  "a": "X",
+  "q": "MAC(메시지 인증 코드)은 부인방지를 제공한다.",
+  "exp": "대칭키 공유이므로 부인방지는 제공하지 못한다(무결성·데이터 원천 인증만).",
+  "src": "2027 9급 정보보호론 기본서 · PART 6 OX 212제"
+ },
+ {
+  "id": "sec02",
+  "s": "sec",
+  "t": "ox",
+  "a": "O",
+  "q": "DAC는 객체 소유자가 권한을 임의로 부여·회수하는 방식이다.",
+  "exp": "DAC(임의적 접근통제)의 정의다.",
+  "src": "2027 9급 정보보호론 기본서 · PART 6 OX 212제"
+ },
+ {
+  "id": "sec03",
+  "s": "sec",
+  "t": "ox",
+  "a": "O",
+  "q": "DES는 64비트 블록, 56비트 키, 16라운드의 Feistel 구조이다.",
+  "exp": "DES의 제원이다. 실질 키 길이는 패리티 8비트를 뺀 56비트다.",
+  "src": "2027 9급 정보보호론 기본서 · PART 6 OX 212제"
+ },
+ {
+  "id": "sec04",
+  "s": "sec",
+  "t": "ox",
+  "a": "X",
+  "q": "CBC에서 암호화는 병렬 처리가 가능하다.",
+  "exp": "CBC 암호화는 순차적이고, 복호화만 병렬 처리가 가능하다.",
+  "src": "2027 9급 정보보호론 기본서 · PART 6 OX 212제"
+ },
+ {
+  "id": "sec05",
+  "s": "sec",
+  "t": "ox",
+  "a": "X",
+  "q": "RSA에서 암호화에는 송신자의 개인키를 사용한다.",
+  "exp": "암호화는 수신자의 공개키, 서명은 송신자의 개인키를 사용한다.",
+  "src": "2027 9급 정보보호론 기본서 · PART 6 OX 212제"
+ },
+ {
+  "id": "sec06",
+  "s": "sec",
+  "t": "ox",
+  "a": "O",
+  "q": "Kerberos는 KDC(AS·TGS)가 TGT와 서비스 티켓을 발급하는 대칭키 SSO이다.",
+  "exp": "Kerberos의 구조다.",
+  "src": "2027 9급 정보보호론 기본서 · PART 6 OX 212제"
+ },
+ {
+  "id": "sec07",
+  "s": "sec",
+  "t": "ox",
+  "a": "O",
+  "q": "전자서명은 송신자 개인키로 서명하고 송신자 공개키로 검증하며 기밀성은 제공하지 않는다.",
+  "exp": "전자서명은 무결성·인증·부인방지를 제공하고 기밀성은 제공하지 않는다.",
+  "src": "2027 9급 정보보호론 기본서 · PART 6 OX 212제"
+ },
+ {
+  "id": "sec08",
+  "s": "sec",
+  "t": "ox",
+  "a": "X",
+  "q": "OWASP Top 10:2021의 A01은 Injection이다.",
+  "exp": "A01은 Broken Access Control이고, Injection은 A03이다.",
+  "src": "2027 9급 정보보호론 기본서 · PART 6 OX 212제"
+ },
+ {
+  "id": "sec09",
+  "s": "sec",
+  "t": "ox",
+  "a": "O",
+  "q": "AH는 무결성·인증만 제공하고 암호화는 하지 않으며, 프로토콜 번호는 51이다.",
+  "exp": "AH는 프로토콜 번호 51, ESP는 50이다.",
+  "src": "2027 9급 정보보호론 기본서 · PART 6 OX 212제"
+ },
+ {
+  "id": "sec10",
+  "s": "sec",
+  "t": "ox",
+  "a": "O",
+  "q": "TLS 1.2는 2-RTT, TLS 1.3은 1-RTT 핸드셰이크이다.",
+  "exp": "TLS 1.3은 1-RTT 핸드셰이크다.",
+  "src": "2027 9급 정보보호론 기본서 · PART 6 OX 212제"
+ },
+ {
+  "id": "sec11",
+  "s": "sec",
+  "t": "ox",
+  "a": "X",
+  "q": "POODLE은 TLS 1.3의 AEAD 취약점이다.",
+  "exp": "POODLE은 SSL 3.0 CBC 패딩 오라클 취약점이다.",
+  "src": "2027 9급 정보보호론 기본서 · PART 6 OX 212제"
+ },
+ {
+  "id": "sec12",
+  "s": "sec",
+  "t": "ox",
+  "a": "X",
+  "q": "RPO가 클수록 더 자주 백업해야 한다.",
+  "exp": "RPO는 허용 데이터 손실 시점이라 작을수록 자주 백업해야 한다.",
+  "src": "2027 9급 정보보호론 기본서 · PART 6 OX 212제"
+ },
+ {
+  "id": "sec13",
+  "s": "sec",
+  "t": "ox",
+  "a": "X",
+  "q": "여권번호와 운전면허번호는 민감정보이다.",
+  "exp": "둘 다 고유식별정보다.",
+  "src": "2027 9급 정보보호론 기본서 · PART 6 OX 212제"
+ },
+ {
+  "id": "sec14",
+  "s": "sec",
+  "t": "fill",
+  "a": [
+   "Bell-LaPadula",
+   "벨라파듈라",
+   "Bell LaPadula",
+   "BLP"
+  ],
+  "q": "No Read Up·No Write Down을 규칙으로 하는 기밀성 모델은 ( )이다.",
+  "exp": "Bell-LaPadula(BLP) 기밀성 모델이다.",
+  "src": "2027 9급 정보보호론 기본서 · 부록 6 빈칸 120제"
+ },
+ {
+  "id": "sec15",
+  "s": "sec",
+  "t": "fill",
+  "a": [
+   "DES"
+  ],
+  "q": "64비트 블록, 56비트 키, 16라운드의 Feistel 구조 블록 암호는 ( )이다.",
+  "exp": "64비트 블록, 56비트 키, 16라운드 Feistel 구조의 DES다.",
+  "src": "2027 9급 정보보호론 기본서 · 부록 6 빈칸 120제"
+ },
+ {
+  "id": "sec16",
+  "s": "sec",
+  "t": "fill",
+  "a": [
+   "충돌"
+  ],
+  "q": "해시 함수의 세 성질은 역상 저항성, 제2역상 저항성, ( ) 저항성이다.",
+  "exp": "역상·제2역상·충돌 저항성이다.",
+  "src": "2027 9급 정보보호론 기본서 · 부록 6 빈칸 120제"
+ },
+ {
+  "id": "sec17",
+  "s": "sec",
+  "t": "fill",
+  "a": [
+   "TGT"
+  ],
+  "q": "서비스 티켓을 요청할 때 사용하는 티켓은 ( )이다.",
+  "exp": "TGT를 가지고 TGS에 서비스 티켓을 요청한다.",
+  "src": "2027 9급 정보보호론 기본서 · 부록 6 빈칸 120제"
+ },
+ {
+  "id": "sec18",
+  "s": "sec",
+  "t": "fill",
+  "a": [
+   "파라미터화된 질의",
+   "준비된 문",
+   "파라미터화된 질의(준비된 문)",
+   "Prepared Statement"
+  ],
+  "q": "SQL 삽입의 가장 확실한 대응은 ( )이다.",
+  "exp": "파라미터화된 질의(준비된 문)다.",
+  "src": "2027 9급 정보보호론 기본서 · 부록 6 빈칸 120제"
+ },
+ {
+  "id": "sec19",
+  "s": "sec",
+  "t": "fill",
+  "a": [
+   "51"
+  ],
+  "q": "IPSec AH의 프로토콜 번호는 ( )이다.",
+  "exp": "AH는 51, ESP는 50이다.",
+  "src": "2027 9급 정보보호론 기본서 · 부록 6 빈칸 120제"
+ },
+ {
+  "id": "sec20",
+  "s": "sec",
+  "t": "fill",
+  "a": [
+   "잔여"
+  ],
+  "q": "통제 적용 후 남는 위험은 ( ) 위험이다.",
+  "exp": "통제 후 남는 위험이 잔여 위험이다.",
+  "src": "2027 9급 정보보호론 기본서 · 부록 6 빈칸 120제"
+ }
+];
+var ITEM_MAP = {};
+ITEMS.forEach(function(it){ ITEM_MAP[it.id] = it; });
+var DAYS = ['일','월','화','수','목','금','토'];
+var K_ITEM = 'oxq.v1.item.';
+var K_SUBJ = 'oxq.v1.subj.';
+var K_STREAK = 'oxq.v1.streak';
+var K_BEST = 'oxq.v1.best';
+var K_MORNING = 'oxq.v1.morning.';
+var CTA_ITEMS = [
+  { tag:'크몽 판매중', title:'2027 9급 전산직 컴퓨터일반·정보보호론 기본서 2권', meta:'18,000원 · OX 300제·212제 수록', href:'https://kmong.com/gig/955443' },
+  { tag:'크몽 판매중', title:'2027 9급 공무원 영어문법 120쪽 완전정복 PDF', meta:'11,000원 · 문법 함정 40선·실전 40문항', href:'https://kmong.com/gig/955219' },
+  { tag:'크몽 심사 제출 · 12호', title:'2027 9급 국어 신유형 기본서 512문항 PDF 2종', meta:'15,000원 예정 · 승인 후 판매 시작', href:'' },
+  { tag:'무료 블로그', title:'공시 1분 티스토리', meta:'매일 아침 1분 공시 정리 · gongsi1min.tistory.com', href:'https://gongsi1min.tistory.com' }
+];
+
+function $(id){ return document.getElementById(id); }
+function sget(k){ try { return localStorage.getItem(k); } catch(e){ return null; } }
+function sset(k, v){ try { localStorage.setItem(k, String(v)); } catch(e){} }
+function jget(k){ var v = sget(k); if (v === null || v === undefined) return null; try { return JSON.parse(v); } catch(e){ return null; } }
+
+function pad2(n){ return (n < 10 ? '0' : '') + n; }
+function dateKey(d){ d = d || new Date(); return d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate()); }
+function dateLabel(d){ d = d || new Date(); return (d.getMonth() + 1) + '월 ' + d.getDate() + '일 ' + DAYS[d.getDay()] + '요일'; }
+
+function hashStr(s){ var h = 2166136261; for (var i = 0; i < s.length; i++){ h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
+function mulberry32(a){ return function(){ a |= 0; a = a + 0x6D2B79F5 | 0; var t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+
+function subjByCode(code){ for (var i = 0; i < SUBJECTS.length; i++) if (SUBJECTS[i].code === code) return SUBJECTS[i]; return null; }
+function itemsOf(code){ return ITEMS.filter(function(it){ return it.s === code; }); }
+function itemById(id){ return ITEM_MAP[id] || null; }
+
+function morningIds(dk){
+  var rng = mulberry32(hashStr('morning-' + dk));
+  var lists = SUBJECTS.map(function(s){
+    var arr = itemsOf(s.code).map(function(it){ return it.id; });
+    for (var i = arr.length - 1; i > 0; i--){ var j = Math.floor(rng() * (i + 1)); var t = arr[i]; arr[i] = arr[j]; arr[j] = t; }
+    return arr;
+  });
+  var start = Math.floor(rng() * SUBJECTS.length);
+  var out = [], round = 0;
+  while (out.length < 10 && round < 5) {
+    for (var k = 0; k < SUBJECTS.length && out.length < 10; k++) {
+      var li = lists[(start + k) % SUBJECTS.length];
+      if (round < li.length) out.push(li[round]);
+    }
+    round++;
+  }
+  return out;
+}
+
+function norm(s){
+  s = String(s == null ? '' : s);
+  if (s.normalize) s = s.normalize('NFKC');
+  return s.toLowerCase().replace(/[\s\u00b7\u2022\u2027.,:;!?'"\u201c\u201d\u2018\u2019()\[\]{}<>\/\\+\-\u2013\u2014_\u2015~`^]/g, '');
+}
+function grade(item, given){
+  if (item.t === 'ox') return given === item.a;
+  var g = norm(given);
+  if (!g) return false;
+  for (var i = 0; i < item.a.length; i++) if (norm(item.a[i]) === g) return true;
+  return false;
+}
+function answerLabel(item){
+  if (item.t === 'ox') return item.a;
+  return "'" + item.a[0] + "'";
+}
+
+function loadRec(id){ var r = jget(K_ITEM + id); if (!r || typeof r !== 'object') r = {a:0,c:0,l:''}; return r; }
+function loadSubj(code){ var r = jget(K_SUBJ + code); if (!r || typeof r !== 'object') r = {a:0,c:0}; return r; }
+function getStreak(){ var n = parseInt(sget(K_STREAK) || '0', 10); return isNaN(n) ? 0 : n; }
+function getBest(){ var n = parseInt(sget(K_BEST) || '0', 10); return isNaN(n) ? 0 : n; }
+
+var state = { screen:'home', session:null, lastResult:null };
+
+function create(tag, cls, text){
+  var n = document.createElement(tag);
+  if (cls) n.className = cls;
+  if (text !== undefined && text !== null) n.textContent = text;
+  return n;
+}
+function clearNode(n){ n.textContent = ''; }
+
+function show(name){
+  var ids = { home:'scr-home', quiz:'scr-quiz', result:'scr-result' };
+  var names = ['home','quiz','result'];
+  for (var i = 0; i < names.length; i++) $(ids[names[i]]).hidden = (names[i] !== name);
+  state.screen = name;
+  if (window.scrollTo) { try { window.scrollTo(0, 0); } catch(e){} }
+}
+
+function countSolved(its){
+  var n = 0;
+  for (var i = 0; i < its.length; i++) if (loadRec(its[i].id).a > 0) n++;
+  return n;
+}
+
+function buildCTA(box){
+  clearNode(box);
+  var card = create('section','cta-card');
+  card.appendChild(create('p','eyebrow','더 깊이 공부하기'));
+  card.appendChild(create('h2','cta-title','9급 기본서 · 매일 정리 자료'));
+  CTA_ITEMS.forEach(function(c){
+    var a = document.createElement(c.href ? 'a' : 'div');
+    a.className = 'cta-link' + (c.href ? '' : ' soon');
+    if (c.href) { a.setAttribute('href', c.href); a.setAttribute('target','_blank'); a.setAttribute('rel','noopener'); }
+    a.appendChild(create('span','cta-tag' + (c.href ? '' : ' pending'), c.tag));
+    a.appendChild(create('b', null, c.title));
+    a.appendChild(create('span','cta-meta', c.meta));
+    card.appendChild(a);
+  });
+  card.appendChild(create('p','fine','판매중 상품은 크몽에서 실제 판매 중인 상품이고, 12호 국어 기본서는 크몽에 심사 제출된 상태입니다.'));
+  box.appendChild(card);
+}
+
+function renderHome(){
+  var d = new Date();
+  var dk = dateKey(d);
+  $('morning-date').textContent = dateLabel(d);
+  var m = jget(K_MORNING + dk);
+  var doneBox = $('morning-done');
+  clearNode(doneBox);
+  if (m && typeof m.t === 'number' && m.t > 0 && typeof m.c === 'number') {
+    doneBox.hidden = false;
+    var mpct = Math.round((m.c / m.t) * 100);
+    doneBox.appendChild(create('span','pill','오늘 완료 · ' + m.c + ' / ' + m.t + ' (' + mpct + '%)'));
+    $('btn-morning').textContent = '모닝 챌린지 한 번 더';
+    $('morning-note').textContent = '오늘 문제는 그대로 · 내일 새 10문제';
+  } else {
+    doneBox.hidden = true;
+    $('btn-morning').textContent = '모닝 챌린지 시작';
+    $('morning-note').textContent = '매일 문제가 바뀝니다 · 6과목에서 고른 10문제';
+  }
+  var ta = 0, tc = 0, solved = 0, wrongTotal = 0;
+  SUBJECTS.forEach(function(s){
+    var r = loadSubj(s.code); ta += (r.a || 0); tc += (r.c || 0);
+    itemsOf(s.code).forEach(function(it){
+      var rec = loadRec(it.id);
+      if (rec.a > 0) solved++;
+      if (rec.l === 'w') wrongTotal++;
+    });
+  });
+  $('home-acc').textContent = ta > 0 ? Math.round(tc / ta * 100) + '%' : '—';
+  $('home-count').textContent = solved + ' / ' + ITEMS.length;
+  $('home-streak').textContent = '연속 ' + getStreak();
+  $('home-streak2').textContent = String(getStreak());
+  $('home-best').textContent = String(getBest());
+  $('home-wrong-total').textContent = wrongTotal > 0 ? '다시 볼 오답 ' + wrongTotal + '개' : '오답 없음';
+
+  var list = $('subject-list');
+  clearNode(list);
+  SUBJECTS.forEach(function(s){
+    var its = itemsOf(s.code);
+    var r = loadSubj(s.code);
+    var wrong = 0;
+    its.forEach(function(it){ if (loadRec(it.id).l === 'w') wrong++; });
+    var acc = r.a > 0 ? Math.round(r.c / r.a * 100) : 0;
+    var card = create('div','subj');
+    var head = create('div','subj-head');
+    var dot = create('i','dot'); dot.style.background = s.color;
+    head.appendChild(dot);
+    head.appendChild(create('h3','subj-name', s.name));
+    head.appendChild(create('span','quiet subj-n', its.length + '문항'));
+    card.appendChild(head);
+    var statText = r.a > 0 ? ('정답률 ' + acc + '% · 푼 문제 ' + countSolved(its) + ' / ' + its.length) : '아직 풀지 않음';
+    card.appendChild(create('p','subj-stat', statText));
+    var tr = create('div','track');
+    var fl = create('div','fill'); fl.style.width = acc + '%';
+    tr.appendChild(fl); card.appendChild(tr);
+    var row = create('div','subj-actions');
+    var b1 = create('button','btn small', its.length + '문항 풀기');
+    b1.type = 'button';
+    b1.addEventListener('click', function(){ startSession('subject', s.code); });
+    row.appendChild(b1);
+    if (wrong > 0) {
+      var b2 = create('button','btn small ghost', '오답만 ' + wrong);
+      b2.type = 'button';
+      b2.addEventListener('click', function(){ startWrongSubject(s.code); });
+      row.appendChild(b2);
+    }
+    card.appendChild(row);
+    list.appendChild(card);
+  });
+}
+
+function startSession(mode, code, idsOverride, titleOverride){
+  var ids, title;
+  if (mode === 'morning') {
+    ids = morningIds(dateKey());
+    title = '모닝 챌린지';
+    code = 'mix';
+  } else if (mode === 'subject') {
+    ids = itemsOf(code).map(function(it){ return it.id; });
+    title = subjByCode(code).name;
+  } else {
+    ids = idsOverride || [];
+    title = titleOverride || '다시 풀기';
+    code = code || 'mix';
+  }
+  if (!ids.length) return;
+  state.session = { mode:mode, code:code, ids:ids, idx:0, answers:[], title:title, answered:false };
+  show('quiz');
+  renderQuiz();
+}
+
+function startWrongSubject(code){
+  var ids = itemsOf(code).filter(function(it){ return loadRec(it.id).l === 'w'; }).map(function(it){ return it.id; });
+  if (!ids.length) return;
+  startSession('wrong', code, ids, subjByCode(code).name + ' 오답');
+}
+
+function renderQuiz(){
+  var ses = state.session;
+  if (!ses) return;
+  var item = itemById(ses.ids[ses.idx]);
+  var n = ses.ids.length;
+  $('quiz-mode').textContent = ses.title;
+  $('quiz-count').textContent = (ses.idx + 1) + ' / ' + n;
+  $('quiz-bar').style.width = Math.round((ses.idx / n) * 100) + '%';
+  $('quiz-streak').textContent = '연속 ' + getStreak();
+  $('quiz-type').textContent = item.t === 'ox' ? 'O/X 판단' : '빈칸 암기';
+  $('quiz-q').textContent = item.q;
+  var oxRow = $('quiz-ox'), form = $('fill-form'), fb = $('feedback');
+  fb.hidden = true;
+  fb.className = 'feedback';
+  $('fb-state').className = 'fb-state';
+  $('fb-state').textContent = '';
+  $('fb-answer').textContent = '';
+  $('fb-exp').textContent = '';
+  $('fb-src').textContent = '';
+  $('btn-next').hidden = true;
+  var bo = $('btn-o'), bx = $('btn-x');
+  bo.disabled = false; bx.disabled = false;
+  bo.className = 'ox-btn'; bx.className = 'ox-btn';
+  $('fill-input').disabled = false;
+  $('fill-input').value = '';
+  $('btn-check').disabled = false;
+  if (item.t === 'ox') {
+    oxRow.hidden = false; form.hidden = true; $('btn-giveup').hidden = true;
+  } else {
+    oxRow.hidden = true; form.hidden = false; $('btn-giveup').hidden = false;
+  }
+  ses.answered = false;
+}
+
+function submitAnswer(given, gaveUp){
+  var ses = state.session;
+  if (!ses || ses.answered) return;
+  var item = itemById(ses.ids[ses.idx]);
+  var ok = gaveUp ? false : grade(item, given);
+  ses.answered = true;
+  ses.answers.push({ id:item.id, ok:ok, given:gaveUp ? '' : String(given) });
+
+  var rec = loadRec(item.id);
+  rec.a = (rec.a || 0) + 1;
+  if (ok) rec.c = (rec.c || 0) + 1;
+  rec.l = ok ? 'c' : 'w';
+  sset(K_ITEM + item.id, JSON.stringify(rec));
+
+  var sr = loadSubj(item.s);
+  sr.a = (sr.a || 0) + 1;
+  if (ok) sr.c = (sr.c || 0) + 1;
+  sset(K_SUBJ + item.s, JSON.stringify(sr));
+
+  var st = getStreak(), best = getBest();
+  if (ok) { st = st + 1; if (st > best) best = st; } else { st = 0; }
+  sset(K_STREAK, st);
+  sset(K_BEST, best);
+
+  if (ses.mode === 'morning' && ses.idx === ses.ids.length - 1) {
+    var c = 0;
+    for (var i = 0; i < ses.answers.length; i++) if (ses.answers[i].ok) c++;
+    sset(K_MORNING + dateKey(), JSON.stringify({ c:c, t:ses.ids.length }));
+  }
+  showFeedback(item, ok, given, gaveUp);
+}
+
+function showFeedback(item, ok, given, gaveUp){
+  var fb = $('feedback');
+  fb.hidden = false;
+  var st = $('fb-state');
+  st.textContent = ok ? '정답' : (gaveUp ? '오답 · 답을 확인하세요' : '오답');
+  st.className = 'fb-state ' + (ok ? 'ok' : 'bad');
+  var ans = '정답: ' + answerLabel(item);
+  if (item.t === 'fill' && !ok && !gaveUp && given && String(given).trim()) ans += '  (내 답: ' + String(given).trim() + ')';
+  $('fb-answer').textContent = ans;
+  $('fb-exp').textContent = item.exp;
+  $('fb-src').textContent = '출처 · ' + item.src;
+  var ses = state.session;
+  if (item.t === 'ox') {
+    var bo = $('btn-o'), bx = $('btn-x');
+    bo.disabled = true; bx.disabled = true;
+    if (!gaveUp) {
+      var chosen = (given === 'X') ? bx : bo;
+      chosen.className = 'ox-btn ' + (ok ? 'picked-ok' : 'picked-bad');
+    }
+    if (!ok) {
+      var correctBtn = (item.a === 'O') ? bo : bx;
+      correctBtn.className = 'ox-btn rev';
+    }
+  } else {
+    $('fill-input').disabled = true;
+    $('btn-check').disabled = true;
+  }
+  $('btn-giveup').hidden = true;
+  var next = $('btn-next');
+  next.hidden = false;
+  next.textContent = (ses.idx === ses.ids.length - 1) ? '결과 보기' : '다음 문제';
+  $('quiz-streak').textContent = '연속 ' + getStreak();
+  $('quiz-bar').style.width = Math.round(((ses.idx + 1) / ses.ids.length) * 100) + '%';
+  var nb = $('btn-next');
+  if (nb.scrollIntoView) { try { nb.scrollIntoView({ block:'nearest' }); } catch(e){} }
+}
+
+function nextQuestion(){
+  var ses = state.session;
+  if (!ses || !ses.answered) return;
+  if (ses.idx < ses.ids.length - 1) { ses.idx++; renderQuiz(); }
+  else finishSession();
+}
+
+function finishSession(){
+  var ses = state.session;
+  if (!ses) return;
+  var total = ses.ids.length, correct = 0, wrong = [];
+  for (var i = 0; i < ses.answers.length; i++) {
+    if (ses.answers[i].ok) correct++;
+    else wrong.push(ses.answers[i].id);
+  }
+  var res = { mode:ses.mode, code:ses.code, title:ses.title, total:total, correct:correct, wrong:wrong };
+  state.lastResult = res;
+  renderResult(res);
+  show('result');
+}
+
+function distinctSubjects(ids){
+  var seen = {}, out = [];
+  for (var i = 0; i < ids.length; i++) {
+    var s = itemById(ids[i]).s;
+    if (!seen[s]) { seen[s] = true; out.push(s); }
+  }
+  return out;
+}
+
+function breakdownRows(res){
+  var rows = [];
+  var answers = (state.session && state.session.answers) ? state.session.answers : [];
+  var multi = distinctSubjects(res.answersIds || []).length > 1;
+  if (multi) {
+    SUBJECTS.forEach(function(s){
+      var t = 0, c = 0;
+      for (var i = 0; i < answers.length; i++) {
+        var it = itemById(answers[i].id);
+        if (it.s === s.code) { t++; if (answers[i].ok) c++; }
+      }
+      if (t > 0) rows.push({ label:s.name, c:c, t:t });
+    });
+  } else {
+    var types = [{ k:'ox', label:'O/X 판정' }, { k:'fill', label:'빈칸 암기' }];
+    types.forEach(function(ty){
+      var t = 0, c = 0;
+      for (var i = 0; i < answers.length; i++) {
+        var it = itemById(answers[i].id);
+        if (it.t === ty.k) { t++; if (answers[i].ok) c++; }
+      }
+      if (t > 0) rows.push({ label:ty.label, c:c, t:t });
+    });
+  }
+  return rows;
+}
+
+function buildShare(res, rows){
+  var d = new Date();
+  var headName = (res.mode === 'morning') ? '오늘의 모닝 챌린지' : res.title;
+  var pct = res.total ? Math.round(res.correct / res.total * 100) : 0;
+  var lines = [];
+  lines.push('[9급 O/X 암기 퀴즈 · ' + headName + ']');
+  lines.push(dateKey(d) + ' 결과: ' + res.correct + ' / ' + res.total + ' (' + pct + '%)');
+  if (rows.length) {
+    lines.push(rows.map(function(r){ return r.label + ' ' + r.c + '/' + r.t; }).join(' · '));
+  }
+  if (res.wrong.length) {
+    var wl = [];
+    for (var i = 0; i < res.wrong.length && i < 3; i++) {
+      var q = itemById(res.wrong[i]).q;
+      if (q.length > 28) q = q.slice(0, 28) + '…';
+      wl.push(q);
+    }
+    lines.push('틀린 문제: ' + wl.join(' / ') + (res.wrong.length > 3 ? ' 외 ' + (res.wrong.length - 3) + '개' : ''));
+  } else {
+    lines.push('틀린 문제 없음 · 전부 정답!');
+  }
+  lines.push('최고 연속 정답 ' + getBest() + '문제 · 매일 1분 공시');
+  lines.push('https://gongsi1min.tistory.com');
+  lines.push('#9급공무원 #공무원시험 #공시');
+  return lines.join('\n');
+}
+
+function renderResult(res){
+  $('res-mode').textContent = res.title;
+  $('res-title').textContent = (res.mode === 'morning') ? '오늘의 모닝 챌린지 완료' : (res.title + ' 완료');
+  var pct = res.total ? Math.round(res.correct / res.total * 100) : 0;
+  $('res-score').textContent = String(res.correct);
+  $('res-total').textContent = ' / ' + res.total;
+  $('res-pct').textContent = pct + '%';
+  $('res-line').textContent = '현재 연속 ' + getStreak() + ' · 최고 연속 ' + getBest();
+
+  // breakdown
+  var bd = $('res-breakdown');
+  clearNode(bd);
+  var ids = [];
+  for (var i = 0; i < state.session.answers.length; i++) ids.push(state.session.answers[i].id);
+  res.answersIds = ids;
+  var rows = breakdownRows(res);
+  rows.forEach(function(r){
+    var row = create('div','bd-row');
+    row.appendChild(create('span', null, r.label));
+    row.appendChild(create('b', null, r.c + ' / ' + r.t));
+    bd.appendChild(row);
+  });
+
+  // wrong list
+  var wl = $('res-wrong');
+  clearNode(wl);
+  if (!res.wrong.length) {
+    wl.appendChild(create('p','quiet','틀린 문제가 없습니다.'));
+  } else {
+    res.wrong.forEach(function(id){
+      var it = itemById(id);
+      var box = create('div','wrong-item');
+      box.appendChild(create('p','wq', it.q));
+      var wa = create('p','wa');
+      wa.appendChild(create('span', null, '정답 '));
+      wa.appendChild(create('b', null, answerLabel(it)));
+      wa.appendChild(create('span', null, ' · ' + it.exp));
+      box.appendChild(wa);
+      wl.appendChild(box);
+    });
+  }
+
+  var rw = $('btn-retry-wrong');
+  if (res.wrong.length) { rw.hidden = false; rw.textContent = '오답만 다시 풀기 (' + res.wrong.length + '문항)'; }
+  else rw.hidden = true;
+  $('btn-retry-all').textContent = '같은 범위 다시 풀기 (' + res.total + '문항)';
+
+  $('share-text').value = buildShare(res, rows);
+  $('copy-note').textContent = '';
+}
+
+function copyShare(){
+  var ta = $('share-text');
+  var text = ta.value;
+  var note = $('copy-note');
+  function fallback(){
+    var ok = false;
+    try {
+      if (ta.focus) ta.focus();
+      if (ta.select) ta.select();
+      if (ta.setSelectionRange) ta.setSelectionRange(0, text.length);
+      ok = !!(document.execCommand && document.execCommand('copy'));
+    } catch(e) { ok = false; }
+    note.textContent = ok ? '복사했습니다. 원하는 곳에 붙여넣으세요.' : '복사가 막혀 있으면 요약을 길게 눌러 직접 복사하세요.';
+  }
+  if (navigator && navigator.clipboard && navigator.clipboard.writeText) {
+    try {
+      navigator.clipboard.writeText(text).then(function(){ note.textContent = '복사했습니다. 원하는 곳에 붙여넣으세요.'; }, fallback);
+    } catch(e) { fallback(); }
+  } else {
+    fallback();
+  }
+}
+
+function bind(){
+  $('btn-morning').addEventListener('click', function(){ startSession('morning'); });
+  $('btn-quit').addEventListener('click', function(){ state.session = null; renderHome(); show('home'); });
+  $('btn-o').addEventListener('click', function(){ submitAnswer('O', false); });
+  $('btn-x').addEventListener('click', function(){ submitAnswer('X', false); });
+  $('fill-form').addEventListener('submit', function(e){
+    if (e && e.preventDefault) e.preventDefault();
+    var v = $('fill-input').value;
+    if (!String(v).trim()) { if ($('fill-input').focus) $('fill-input').focus(); return; }
+    submitAnswer(v, false);
+  });
+  $('btn-giveup').addEventListener('click', function(){ submitAnswer('', true); });
+  $('btn-next').addEventListener('click', nextQuestion);
+  $('btn-retry-wrong').addEventListener('click', function(){
+    var r = state.lastResult;
+    if (!r || !r.wrong.length) return;
+    startSession('wrong', (r.mode === 'morning' || r.code === 'mix') ? 'mix' : r.code, r.wrong.slice(), r.title + ' 오답');
+  });
+  $('btn-retry-all').addEventListener('click', function(){
+    var r = state.lastResult;
+    if (!r) return;
+    var ids = [];
+    for (var i = 0; i < state.session.answers.length; i++) ids.push(state.session.answers[i].id);
+    startSession('repeat', r.code, ids, r.title);
+  });
+  $('btn-home').addEventListener('click', function(){ state.session = null; renderHome(); show('home'); });
+  $('btn-copy').addEventListener('click', copyShare);
+}
+
+function init(){
+  bind();
+  buildCTA($('home-cta'));
+  buildCTA($('result-cta'));
+  renderHome();
+  show('home');
+}
+
+window.__OXQ = {
+  ITEMS: ITEMS, SUBJECTS: SUBJECTS, state: state,
+  morningIds: morningIds, dateKey: dateKey, norm: norm, grade: grade, getStreak: getStreak
+};
+
+if (document.readyState === 'loading' && document.addEventListener) document.addEventListener('DOMContentLoaded', init);
+else init();
+})();
+</script>
+</body>
+</html>
